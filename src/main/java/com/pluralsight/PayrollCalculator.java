@@ -7,10 +7,8 @@ import java.io.IOException;
 public class PayrollCalculator {
     public static void main(String[] args) {
         try {
-            FileReader filereader = new FileReader("src/main/resources/employees.csv");
-            BufferedReader bufferedReader = new BufferedReader(filereader);
+            BufferedReader bufferedReader = new BufferedReader(new FileReader("src/main/resources/employees.csv"));
             bufferedReader.readLine();
-
             String fileLine;
             while ((fileLine = bufferedReader.readLine()) != null){
                 String[] employeeInfo = fileLine.split("\\|");
