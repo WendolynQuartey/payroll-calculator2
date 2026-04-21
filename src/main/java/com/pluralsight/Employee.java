@@ -3,10 +3,10 @@ package com.pluralsight;
 public class Employee {
     private int employeeId;
     private String name;
-    private int hoursWorked;
+    private double hoursWorked;
     private double payRate;
 
-    public Employee(int employeeId, String name, int hoursWorked, double payRate) {
+    public Employee(int employeeId, String name, double hoursWorked, double payRate) {
         this.employeeId = employeeId;
         this.name = name;
         this.hoursWorked = hoursWorked;
@@ -29,11 +29,11 @@ public class Employee {
         this.name = name;
     }
 
-    public int getHoursWorked() {
+    public double getHoursWorked() {
         return hoursWorked;
     }
 
-    public void setHoursWorked(int hoursWorked) {
+    public void setHoursWorked(double hoursWorked) {
         this.hoursWorked = hoursWorked;
     }
 
@@ -45,6 +45,7 @@ public class Employee {
         this.payRate = payRate;
     }
     //endregion
+
     public double getGrossPay() {
         return this.payRate * this.hoursWorked;
     }
