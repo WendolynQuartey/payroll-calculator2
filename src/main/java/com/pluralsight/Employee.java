@@ -12,6 +12,7 @@ public class Employee {
         this.hoursWorked = hoursWorked;
         this.payRate = payRate;
     }
+
     //region getters/setters
     public int getEmployeeId() {
         return employeeId;
